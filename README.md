@@ -1,19 +1,48 @@
 # The Roman Index of 1948
 
-[Read the entries](https://edmondroark.github.io/index-librorum/) · [Browse the chronology](https://edmondroark.github.io/index-librorum/#years) · [Search the scan](https://edmondroark.github.io/index-librorum/#search)
+*A Library of Forbidden Books · EdmondRoark*
 
-The *Index librorum prohibitorum* sometimes lists a single title and sometimes a whole class of books. The difference is easy to miss in a list of authors. This reader sets the printed entry next to the work so you can check the scope of the prohibition yourself.
+[Read online](https://edmondroark.github.io/index-librorum/) · [Two missing orders](https://edmondroark.github.io/index-librorum/after.html) · [Compare the editions](https://edmondroark.github.io/index-librorum/compare.html#p287) · [Chronology](https://edmondroark.github.io/index-librorum/#years) · [Search the scan](https://edmondroark.github.io/index-librorum/#search)
 
 Start with [Flaubert](https://edmondroark.github.io/index-librorum/#entry-1882), then open [20 June 1864](https://edmondroark.github.io/index-librorum/#act-18640620) to see six other entries bearing that date. For a rather different problem, compare the dates for [Soldini](https://edmondroark.github.io/index-librorum/#entry-4075) in the printed volume and a later table.
 
-The selection contains 112 entries with 147 references to 120 dates. There are reading links for 106 entries, in five languages across the collection. The chronology covers only the selection. Machine-text search reaches beyond it, across 531 images with text in the 542-image scan. Check the facsimile before quoting.
-
 ## Offline use
 
-Save **index.html** and open it in a browser. Excerpts, notes, the chronology, search and CSV export work locally. Linked books and full-page images require an internet connection. Saved entries stay in the current browser when local storage is available.
+Download and extract [the full reader](https://github.com/EdmondRoark/index-librorum/archive/refs/heads/main.zip).
+
+Open **index.html** in a browser. Keep both image folders and the accompanying files together. You can turn all 542 pages of the scan, study 128 selected entries and search the machine text of 531 images without a connection. The 219 reading links for 119 entries go to external sites. Six languages are represented.
+
+## A novel missing from the insert
+
+Start with [Two missing orders](https://edmondroark.github.io/index-librorum/after.html). The Holy Office dealt with Kazantzakis before Scheichelbauer. Papal approval and the closing lines put the novel first, too. The journal printed Scheichelbauer’s order in an earlier issue. The fourth date lets readers check all sixteen orders against the list. The linked Vatican texts are external and retain their own terms.
+
+## Where to start
+
+Choose **Read together** to compare pairs of printed entries. Two editions of Descartes’s *Meditations* appear on successive pages with different conditions and dates. A letter by Rousseau carries a date in square brackets and another after the abbreviation *Decr.* Which belongs in the chronology? Three further comparisons follow Beccaria, Voltaire, Flaubert and Balzac.
+
+Select **Turn the pages** in an entry, or open a full page from a search result. The arrow keys turn pages. Press Escape to return. The printed folio and the image number are different. If only index.html is available, the excerpts, comparisons, chronology, search and export still work. Use the original PDF link for a full page.
+
+The chronology connects 163 references to 127 dates in this selection. Neither the number of books affected nor the number of distinct decrees follows from those counts. The 1948 volume contains many entries outside this selection. Saved choices stay in your current browser when local storage is available. Export your selection to keep a separate list.
 
 ## Sources and reuse
 
-[ULiège Library, DONum 043556A](https://hdl.handle.net/2268.1/15340), *Index librorum prohibitorum*, Vatican City, 1948. Page excerpts have been cropped and resized and the machine text normalized. This independent noncommercial edition is offered under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Linked books retain their own rights. No institutional endorsement is implied.
+[ULiège Library, DONum 043556A](https://hdl.handle.net/2268.1/15340), *Index librorum prohibitorum*, Vatican City, 1948. The 542 images are resized WebP derivatives of the library scan. Excerpts have been cropped and resized, and machine text normalized. This independent noncommercial edition is offered under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). No institutional endorsement is implied.
 
-[Source notes](https://edmondroark.github.io/index-librorum/#method) describe apparent gaps in the scan, eight comparisons with a digital table and differences between indexed works and linked editions. AI tools assisted research, transcription, writing, programming and checks.
+[Sources](https://edmondroark.github.io/index-librorum/#method) in the reader explains the apparent gaps at printed pages 384–385 and 436–437, compares eight records against a separate digital table, and describes the limits of transcription and edition matching. **Entries.csv** records the selected entries, dates, notes and links. A reading copy may give a different edition, translation, related text or example. Linked works retain their own rights. AI tools assisted research, transcription, writing, programming and checks.
+
+## Compare the editions
+
+Open **compare.html** to put two books side by side. Keep both the **1938** and **pages** folders. The second source is [ULiège Library, DONum 043668A](https://hdl.handle.net/2268.1/15339), *Index librorum prohibitorum*, Vatican City, 1938. Its printed title page names Pius XI. All 548 images have been resized for this edition. Machine text on 537 of them has been normalized for search. The same noncommercial share-alike terms apply. Neither scan has been silently completed from the other.
+
+Start at page 287, where the 1938 alphabetical entry for Alfred Loisy leaves out part of a 1932 decree. The reader links to the Vatican publication of that decision and to the separate July 1938 decree. Pages 6 and 309 show how a newspaper and seven books received different treatment. The later scan also contains an unnumbered supplement through 5 January 1954. **Supplement.csv** lists 15 headings and 13 dates in printed order with abbreviated descriptions. The register is separate from the 128 selections and their chronology.
+
+**Alignment.csv** covers printed pages 3 through 508. Image numbers count from one in each source PDF. The four absent images remain blank in the 1948 column. The score compares sets of distinct five-character strings after normalizing the text and discarding spaces. The Sørensen–Dice coefficient divides twice the intersection size by the sum of the two set sizes. Candidates run from eight pages earlier to eight later within the alphabetical range. The margin subtracts the runner-up score from the best. Figures are rounded to three decimals after ranking. At 288 the closest match in 1938 is 287, but the visible numbers confirm the original pairing. This test checks sequence. It cannot certify individual words, identify every revision or establish a date by itself.
+
+
+## The added leaf and its two gaps
+
+Open **after.html**. The fifteen headings in the insert correspond to fourteen orders, including one under two names. The reader compares these with the two other explicit insertion orders located with meeting dates in the same interval. Set an inclusive cutoff on the date printed on the journal issue. The last necessary issue is dated 16 February 1954 and the first excluded one 28 May. Each of the 101 calendar days from 16 February through 27 May reproduces the selection within these sixteen orders. Meeting dates, papal approvals and closing lines all fail to separate the two groups. The approval test also fails using only Kazantzakis and Scheichelbauer, independently of the disputed weekday for Oraison. This does not date the printing of the leaf.
+
+**Notices.csv** includes 32 records. The entry and gap classes are the sixteen orders in the comparison. Later marks nine subsequent explicit orders. Ban, warning and close record seven related documents outside that count. Meeting dates, closing dates and issue dates are distinct fields. The approval column covers the sixteen orders in the test. It uses the date given in the papal approval clause, with disagreements flagged in the notes. Unknown days or missing dates are left incomplete. Page links identify the notice and its issue header in the Vatican's online Acta Apostolicae Sedis volumes. Titles are shortened and names normalized. The two CSVs describing the leaf preserve separate units, printed headings in Supplement.csv and decisions in Notices.csv.
+
+**Volumes.csv** records the 19 PDF links, page counts and SHA-256 digests of the files searched. Those PDFs are linked only. No Vatican PDF content is bundled. This comparison is a targeted survey, subject to gaps in text recognition and incomplete coverage. Notes flag damaged or discrepant dates. The new material is part of the same independent, noncommercial share-alike reader. AI assisted research, writing, software and checks.
