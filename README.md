@@ -6,6 +6,12 @@
 
 Start with [Flaubert](https://edmondroark.github.io/index-librorum/#entry-1882), then open [20 June 1864](https://edmondroark.github.io/index-librorum/#act-18640620) to see six other entries bearing that date. For a rather different problem, compare the dates for [Soldini](https://edmondroark.github.io/index-librorum/#entry-4075) in the printed volume and a later table.
 
+## When one date became two
+
+[Follow John Selden through six editions](https://edmondroark.github.io/index-librorum/selden.html). Two books once shared a date. The revised dates are 281 days apart. The editors explain what changed in the 1900 preface. Compare 43 listings and cross-references on four 1938 pages with earlier editions, inspect the images and download the table. The corresponding four pages are still absent from the Liège scan of 1948.
+
+The standalone study credits the Wellcome Collection for the public-domain 1758 images and ULiège Library for the adapted 1938 and 1948 images. The study and its table follow the same noncommercial share-alike terms as the reader.
+
 ## Offline use
 
 Download and extract [the full reader](https://github.com/EdmondRoark/index-librorum/archive/refs/heads/main.zip).
