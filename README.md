@@ -6,6 +6,16 @@
 
 Start with [Flaubert](https://edmondroark.github.io/index-librorum/#entry-1882), then open [20 June 1864](https://edmondroark.github.io/index-librorum/#act-18640620) to see six other entries bearing that date. For a rather different problem, compare the dates for [Soldini](https://edmondroark.github.io/index-librorum/#entry-4075) in the printed volume and a later table.
 
+## Search the full digital table
+
+[The Library of Forbidden Books](https://edmondroark.github.io/index-librorum/library.html) brings the 4,602 rows of a separate [Documenta Catholica Omnia table](https://www.documentacatholicaomnia.eu/03d/1948-1948%2C_CDF%2C_Index_Librorum_Prohibitorum%2C_LT.pdf) alongside the Liège facsimile. These are bibliographic records. A single row may point elsewhere, name a particular edition or embrace many works. The table year is preserved even where the printed Index differs.
+
+The catalogue includes 153 reading guides, 25 of them new. Try [the permitted edition of Castiglione](https://edmondroark.github.io/index-librorum/library.html#r1288) or [Fontenelle on other worlds](https://edmondroark.github.io/index-librorum/library.html#r1906). The earlier reading room and chronology retain their original 128-entry selection. 153 catalogue records link to reading copies or examples. The texts live at the linked libraries.
+
+The guide locations have been checked against the images. A further 3,488 suggested locations come from OCR. They are marked separately. 334 “see” fields have suggested destinations within the table. Inspect the evidence before citing a match. The Sources panel describes the method, gaps, credit and export fields. Open **library.html** beside the **pages** folder for offline lookup. External links need a connection.
+
+[What did “all works” include?](https://edmondroark.github.io/index-librorum/scope.html) examines the scope of the formula in the printed rules.
+
 ## When one date became two
 
 [Follow John Selden through six editions](https://edmondroark.github.io/index-librorum/selden.html). Two books once shared a date. The revised dates are 281 days apart. The editors explain what changed in the 1900 preface. Compare 43 listings and cross-references on four 1938 pages with earlier editions, inspect the images and download the table. The corresponding four pages are still absent from the Liège scan of 1948.
